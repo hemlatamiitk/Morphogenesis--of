@@ -1,3 +1,10 @@
+# -*- coding: utf-8 -*-
+"""
+Created on Sat Dec 19 16:41:25 2026
+
+@author: HP
+"""
+
 """
 Biofilm Morphogenesis Model for stress evolution.
 
@@ -31,7 +38,7 @@ def colony_dynamics(t, y, substrate_type):
         H = 1.0 + 0.0625 * t
         alpha_eff = 1.0 * H
     else:
-        H = max(0.05, 1.0 - 0.044 * t)
+        H = (1.0 - 0.044 * t)
         alpha_eff = 0.2 * H
 
     dS_dt = (chi * k_g - alpha_eff) * S - beta_0 * (S**3)
@@ -67,7 +74,7 @@ def compute_relaxation(sol, substrate_type):
     if substrate_type == "soft":
         H = 1.0 + 0.0625 * t
     else:
-        H = np.maximum(0.05, 1.0 - 0.044 * t)
+        H = ( 1.0 - 0.044 * t)
 
     R_par = Gamma_par * H * (1.0 - S**2) * sigma
     R_perp = np.zeros_like(sigma)
