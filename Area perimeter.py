@@ -4,7 +4,7 @@ import cv2
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
-"Input images were first corrected using a second-order polynomial background correction, and the corrected images were then used for colony detection and analysis."
+
 # SETTINGS
 um_per_px = 0.31
 input_folder = r"input path"
