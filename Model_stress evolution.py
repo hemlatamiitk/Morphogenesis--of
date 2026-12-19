@@ -1,10 +1,3 @@
-# -*- coding: utf-8 -*-
-"""
-Created on Sat Dec 19 16:41:25 2026
-
-@author: HP
-"""
-
 """
 Biofilm Morphogenesis Model for stress evolution.
 
